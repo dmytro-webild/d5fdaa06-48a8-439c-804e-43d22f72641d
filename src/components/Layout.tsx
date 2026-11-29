@@ -34,10 +34,6 @@ export default function Layout() {
             text: "Book Call",
             href: "#contact"
           }}
-          secondaryButton={{
-            text: "Client Area",
-            href: "#contact"
-          }}
         />
       </header>
       <main className="flex-grow" data-button="default" data-card="filled" data-pattern="none">
