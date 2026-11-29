@@ -426,41 +426,12 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactFluidForm" data-webild-section-id="ContactFluidForm-1" data-section="contact">
         <ContactFluidForm
-          tag="Start growing"
-          title="Book your roofing consultation call"
-          mutedTitle="consultation call"
-          nameLabel="Full name"
-          emailLabel="Work email"
-          companyLabel="Roofing company"
-          messageLabel="Your message"
-          submitText="Book consultation"
-          variant="reply"
-          avatars={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/young-builder-man-construction-uniform-safety-helmet-calling-someone-with-hand-near-mouth-isolated-blue-wall_141793-15846.jpg",
-              imageAlt: "Young builder man in construction uniform and safety helmet calling someone with hand near mouth over isolated blue wall",
-              initials: "KW"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-engineer-charge-white-helmet-gear-looks-positive_114579-24428.jpg",
-              imageAlt: "Female engineer in charge in white helmet and gear looks positive.",
-              initials: "MF"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/front-close-view-smiling-young-builder-uniform-with-hard-hat-wearing-earplugs-making-stop-gesture-isolated-red-wall_140725-148211.jpg",
-              imageAlt: "Front close view of smiling young builder in uniform with hard hat and wearing earplugs making stop gesture on isolated red wall",
-              initials: "JP"
-            }
-          ]}
-          note="Replies within 2 hours"
-          successText="Consultation request sent!"
-          sendingText="Sending request..."
-          errorText="Submission failed. Try again."
-          placeholders={{
-            name: "Kevin Walsh",
-            company: "Apex Roofing LLC",
-            message: "Share your service areas and ad budget."
-          }}
+          tag="Ready to Scale Your Roofing Business?"
+          title="Book your free strategy call and claim your territory."
+          mutedTitle="and claim your territory."
+          description="Speak directly with our roofing growth team to see how our done-for-you Meta ad system generates 15+ exclusive qualified leads every single month."
+          buttonText="Book Your Free Call"
+          reassuranceText="Free 15-minute consultation · No obligation."
         />
       </div>
     </>
