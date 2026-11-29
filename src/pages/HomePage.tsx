@@ -11,159 +11,18 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroFluidDashboard" data-webild-section-id="HeroFluidDashboard-1" data-section="hero">
         <HeroFluidDashboard
-          tag="Roofing lead generation"
-          title="15 Qualified Roofing Leads Every Month"
+          tag="Done-For-You Meta Ads • Exclusively for US Roofing Businesses"
+          title="15+ Qualified Roofing Leads Every Month."
           mutedTitle="Performance Guaranteed."
-          description="We run targeted Facebook and Instagram ads for US roofing contractors. Get predictable enquiries so you can focus on estimates and jobs."
+          description="We build and manage targeted Facebook & Instagram ad campaigns that deliver exclusive homeowner enquiries straight to your sales team. No generalist marketing fluff — just predictable roofing jobs."
           primaryButton={{
-            text: "Claim Your Leads",
+            text: "Book a Free Strategy Call",
             href: "#contact"
           }}
           secondaryButton={{
-            text: "How It Works",
-            href: "#services"
+            text: "See How It Works",
+            href: "#process"
           }}
-          variant="board"
-          dashboard={{
-            appName: "Lumli Digital",
-            menuLabel: "Menu",
-            navItems: [
-              {
-                label: "Dashboard",
-                icon: "overview"
-              },
-              {
-                label: "Leads Flow",
-                icon: "users"
-              },
-              {
-                label: "Campaigns",
-                icon: "file"
-              },
-              {
-                label: "Analytics",
-                icon: "chart"
-              }
-            ],
-            activeIndex: 0,
-            generalLabel: "General",
-            generalItems: [
-              {
-                label: "Settings",
-                icon: "settings"
-              },
-              {
-                label: "Help Center",
-                icon: "help"
-              }
-            ],
-            pageTitle: "Lead Overview",
-            greeting: "Welcome back, Kevin",
-            subline: "Live campaign performance for your roofing business.",
-            stats: [
-              {
-                label: "Qualified Leads",
-                value: "18 Leads",
-                delta: "+20%",
-                points: [
-                  4,
-                  6,
-                  8,
-                  12,
-                  14,
-                  15,
-                  18
-                ]
-              },
-              {
-                label: "Monthly Target",
-                value: "15 Leads",
-                delta: "100%",
-                points: [
-                  15,
-                  15,
-                  15,
-                  15,
-                  15,
-                  15,
-                  15
-                ]
-              }
-            ],
-            chart: {
-              title: "Monthly Lead Volume",
-              legend: [
-                "Delivered",
-                "Target"
-              ],
-              bars: [
-                {
-                  label: "May",
-                  value: 14,
-                  target: 15
-                },
-                {
-                  label: "Jun",
-                  value: 16,
-                  target: 15
-                },
-                {
-                  label: "Jul",
-                  value: 17,
-                  target: 15
-                },
-                {
-                  label: "Aug",
-                  value: 19,
-                  target: 15
-                },
-                {
-                  label: "Sep",
-                  value: 18,
-                  target: 15
-                },
-                {
-                  label: "Oct",
-                  value: 21,
-                  target: 15
-                }
-              ]
-            },
-            table: {
-              title: "Recent Enquiries",
-              columns: [
-                "Service",
-                "Location"
-              ],
-              rows: [
-                {
-                  title: "Roof Replacement",
-                  meta: "Dallas, TX",
-                  value: "10 mins ago"
-                },
-                {
-                  title: "Storm Damage Repair",
-                  meta: "Houston, TX",
-                  value: "35 mins ago"
-                },
-                {
-                  title: "Shingle Inspection",
-                  meta: "Austin, TX",
-                  value: "2 hours ago"
-                }
-              ]
-            },
-            promo: {
-              title: "Target Achieved",
-              text: "18 qualified leads generated this month.",
-              progress: 1,
-              button: {
-                text: "Get Leads Now",
-                href: "#contact"
-              }
-            }
-          }}
-          introDelay={0.2}
         />
       </div>
 
