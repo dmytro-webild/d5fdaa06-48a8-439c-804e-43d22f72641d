@@ -113,7 +113,7 @@ export default function HomePage() {
               heading: "Instant notification when new leads arrive.",
               description: "Receive verified roofing leads in real time so your sales team can contact homeowners quickly and book estimates.",
               points: [
-                "Instant email and SMS alerts",
+                "Instant phone call connect",
                 "Complete contact details",
                 "Guaranteed 15 leads monthly"
               ],
