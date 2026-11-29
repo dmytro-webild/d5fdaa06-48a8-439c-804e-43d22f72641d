@@ -29,7 +29,7 @@ export default function NavbarLoginTab({
   brand = "Veyra",
   navItems = DEFAULT_ITEMS,
   primaryButton = { text: "Start for free", href: "#pricing" },
-  secondaryButton = { text: "Log in", href: "#" },
+  secondaryButton,
   menuText = "Menu",
   closeText = "Close",
 }: NavbarLoginTabProps) {
