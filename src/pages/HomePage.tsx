@@ -2,6 +2,7 @@ import HeroFluidDashboard from "@/components/sections/hero/HeroFluidDashboard";
 import FeaturesFluidUseCases from "@/components/sections/features/FeaturesFluidUseCases";
 import IntegrationsTileGrid from "@/components/sections/features/IntegrationsTileGrid";
 import ProcessFluidSteps from "@/components/sections/features/ProcessFluidSteps";
+import PricingTwoColumn from "@/components/sections/pricing/PricingTwoColumn";
 import FaqStickyAccordion from "@/components/sections/faq/FaqStickyAccordion";
 import ContactFluidForm from "@/components/sections/contact/ContactFluidForm";
 
@@ -356,6 +357,32 @@ export default function HomePage() {
               }
             }
           ]}
+        />
+      </div>
+
+      <div id="pricing" data-webild-section="PricingTwoColumn" data-webild-section-id="PricingTwoColumn-1" data-section="pricing">
+        <PricingTwoColumn
+          tag="Transparent Pricing"
+          title="Fixed $750/month package with guaranteed performance."
+          mutedTitle="with guaranteed performance."
+          description="No hidden fees, setup costs, or long-term contracts. We manage your entire Meta advertising system for one predictable monthly rate."
+          price="$750"
+          pricePeriod="/ month"
+          managementFeeLabel="Monthly Management Fee"
+          ctaText="Book a Free Strategy Call"
+          ctaHref="#contact"
+          adSpendNotice="Advertising spend is separate from the $750 monthly management fee."
+          inclusionsTitle="Everything included in your monthly package:"
+          inclusions={[
+            "Facebook & Instagram ad management",
+            "Ad creative development and testing",
+            "Lead generation and qualification",
+            "Leads delivered directly to clients",
+            "Ongoing campaign optimization",
+            "Performance tracking and reporting"
+          ]}
+          guaranteeTitle="Our Guarantee"
+          guaranteeText="15 Qualified Roofing Leads Per Month, or We Work for Free Until We Deliver."
         />
       </div>
 
