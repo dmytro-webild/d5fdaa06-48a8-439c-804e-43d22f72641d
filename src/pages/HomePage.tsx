@@ -447,9 +447,7 @@ export default function HomePage() {
             button: {
               text: "Book intake call",
               href: "#contact"
-            },
-            imageSrc: "https://img.b2bpic.net/free-photo/engineers-analyzing-data-digital-tablet_1098-21100.jpg",
-            imageAlt: "Engineers analyzing data on digital tablet"
+            }
           }}
         />
       </div>
