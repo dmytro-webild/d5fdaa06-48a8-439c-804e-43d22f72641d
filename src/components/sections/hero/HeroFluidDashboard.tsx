@@ -32,7 +32,7 @@ export default function HeroFluidDashboard({
   title = "15+ Qualified Roofing Leads Every Month.",
   mutedTitle = "Performance Guaranteed.",
   description = "We build and run targeted Facebook & Instagram ad campaigns that deliver exclusive homeowner enquiries straight to your sales team. No general marketing fluff — just predictable roofing jobs.",
-  primaryButton = { text: "Book a Free Strategy Call", href: "#contact" },
+  primaryButton = { text: "Book a Free Strategy Call", href: "https://calendly.com/lumlidigital-info/15" },
   secondaryButton = { text: "See How It Works", href: "#process" },
   introDelay = 0,
   className = "",

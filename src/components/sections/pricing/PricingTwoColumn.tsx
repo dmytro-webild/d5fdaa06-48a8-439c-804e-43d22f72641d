@@ -56,7 +56,7 @@ export default function PricingTwoColumn({
   price,
   pricePeriod,
   ctaText = "Book a Free Strategy Call",
-  ctaHref = "#contact",
+  ctaHref = "https://calendly.com/lumlidigital-info/15",
   adSpendNotice = "Advertising spend is separate from the management fee.",
   inclusions = DEFAULT_INCLUSIONS,
   guaranteeTitle = "Our Lead Guarantee",

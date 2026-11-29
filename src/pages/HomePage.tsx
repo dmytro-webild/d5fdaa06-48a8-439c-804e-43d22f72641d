@@ -17,7 +17,7 @@ export default function HomePage() {
           description="We build and manage targeted Facebook & Instagram ad campaigns that deliver exclusive homeowner enquiries straight to your sales team. No generalist marketing fluff — just predictable roofing jobs."
           primaryButton={{
             text: "Book a Free Strategy Call",
-            href: "#contact"
+            href: "https://calendly.com/lumlidigital-info/15"
           }}
           secondaryButton={{
             text: "See How It Works",
@@ -160,7 +160,7 @@ export default function HomePage() {
           description="We handle ad creation, lead qualification, and instant notifications so your sales team gets roofing enquiries without manual hassle."
           button={{
             text: "Start Lead Flow",
-            href: "#contact"
+            href: "https://calendly.com/lumlidigital-info/15"
           }}
           items={[
             {
@@ -372,7 +372,7 @@ export default function HomePage() {
           upfrontPeriod="/ 6 months"
           managementFeeLabel="Management Fee Options"
           ctaText="Book a Free Strategy Call"
-          ctaHref="#contact"
+          ctaHref="https://calendly.com/lumlidigital-info/15"
           adSpendNotice="Advertising spend is separate from the management fee."
           inclusionsTitle="Everything included in your package:"
           inclusions={[
@@ -431,6 +431,7 @@ export default function HomePage() {
           mutedTitle="and claim your territory."
           description="Book your free 15-min call and claim your territory."
           buttonText="Book Your Free Call"
+          buttonHref="https://calendly.com/lumlidigital-info/15"
           reassuranceText="Free 15-minute consultation · No obligation."
         />
       </div>
