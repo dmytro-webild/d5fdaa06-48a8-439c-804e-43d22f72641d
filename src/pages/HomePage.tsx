@@ -22,7 +22,7 @@ export default function HomePage() {
             text: "See How It Works",
             href: "#process"
           }}
-          statValue="300+"
+          statValue="315+"
           statLabel="Qualified leads generated for clients this month"
         />
       </div>
