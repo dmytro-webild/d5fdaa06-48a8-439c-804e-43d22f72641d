@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   Calendar,
   Sparkle,
-  TrendingUp,
 } from "lucide-react";
 import MutedAccentTitle from "@/components/kit/MutedAccentTitle";
 import { useKitMotion } from "@/components/kit/kitMotion";
@@ -138,29 +137,16 @@ export default function HeroFluidDashboard({
           {(statValue || statLabel) && (
             <motion.div
               {...rise(3.5)}
-              className="mt-10 inline-flex items-center gap-3.5 sm:gap-4.5 rounded-2xl border border-border/80 bg-card/90 px-4 sm:px-6 py-3 shadow-xs backdrop-blur-sm"
+              className="mt-6 inline-flex items-center gap-2.5 rounded-full border border-border/80 bg-card/90 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-muted-foreground shadow-xs backdrop-blur-sm"
             >
-              <div className="relative flex items-center justify-center size-10 rounded-xl bg-accent/10 border border-accent/20 text-accent shrink-0">
-                <TrendingUp className="size-5 text-accent" />
-                <span className="absolute -top-1 -right-1 flex size-2.5">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75" />
-                  <span className="relative inline-flex rounded-full size-2.5 bg-accent" />
-                </span>
-              </div>
-              <div className="text-left flex flex-col sm:flex-row sm:items-center sm:gap-3">
-                <div className="flex items-center gap-2">
-                  <span className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
-                    {statValue}
-                  </span>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-accent/15 px-2.5 py-0.5 text-[11px] font-semibold text-accent border border-accent/25">
-                    <span className="size-1.5 rounded-full bg-accent" />
-                    This Month
-                  </span>
-                </div>
-                <span className="text-xs sm:text-sm text-muted-foreground font-medium">
-                  {statLabel}
-                </span>
-              </div>
+              <span className="relative flex size-2 shrink-0">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75" />
+                <span className="relative inline-flex rounded-full size-2 bg-accent" />
+              </span>
+              <span>
+                {statValue && <span className="font-semibold text-foreground mr-1.5">{statValue}</span>}
+                {statLabel}
+              </span>
             </motion.div>
           )}
 
