@@ -56,6 +56,22 @@ export default function HeroFluidDashboard({
       aria-label="Hero"
       className={`relative pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-background ${className}`}
     >
+      {/* Faint green square grid background pattern */}
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-[520px] overflow-hidden select-none z-0"
+        aria-hidden="true"
+      >
+        <div
+          className="absolute inset-0 opacity-20"
+          style={{
+            backgroundImage: `linear-gradient(to right, var(--accent) 1px, transparent 1px), linear-gradient(to bottom, var(--accent) 1px, transparent 1px)`,
+            backgroundSize: "44px 44px",
+            WebkitMaskImage: "radial-gradient(ellipse 65% 55% at 50% 35%, black 20%, transparent 100%)",
+            maskImage: "radial-gradient(ellipse 65% 55% at 50% 35%, black 20%, transparent 100%)",
+          }}
+        />
+      </div>
+
       <div className="relative z-10 mx-auto w-[var(--container)]">
         <div className="max-w-4xl mx-auto flex flex-col items-center text-center">
           {/* Eyebrow Label */}
