@@ -436,7 +436,7 @@ export default function HomePage() {
             },
             {
               question: "How are leads delivered to our team?",
-              answer: "Leads are delivered directly to your designated email or phone contact as soon as a homeowner submits an inquiry, allowing fast follow-up."
+              answer: "Leads are delivered instantly to you or your team via phone call connect. If you miss a call, our system sends an automated instant follow-up sms."
             },
             {
               question: "How quickly can campaigns launch?",
