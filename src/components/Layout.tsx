@@ -119,15 +119,15 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "hello@lumlidigital.com",
+                  text: "lumlidigital.info@gmail.com",
                   href: "mailto:hello@lumlidigital.com"
                 },
                 {
-                  text: "100 Pine St, Suite 1200",
+                  text: "",
                   href: "#contact"
                 },
                 {
-                  text: "San Francisco, CA 94111",
+                  text: "",
                   href: "#contact"
                 }
               ]
