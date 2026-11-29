@@ -191,7 +191,7 @@ const ContactFluidForm = ({
                         </div>
                       )}
                       {calendar.buttonText && (
-                        <motion.a variants={row} href={calendar.href ?? "#"} className="flex h-9 items-center justify-center whitespace-nowrap rounded-lg bg-white px-3 text-[length:var(--text-small)] font-medium text-black">
+                        <motion.a variants={row} href={calendar.href ?? "#"} className="flex h-9 items-center justify-center whitespace-nowrap rounded-lg btn-primary px-3 text-[length:var(--text-small)] font-medium">
                           {calendar.buttonText}
                         </motion.a>
                       )}
