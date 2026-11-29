@@ -356,7 +356,7 @@ const PanelBody = ({ panel, variant, run, reduce, delay = 0 }: { panel: Panel; v
         </motion.p>
       )}
       {panel.action && (
-        <motion.div variants={ITEM} className="mt-3 w-full whitespace-nowrap rounded-lg bg-white px-4 py-2.5 text-center text-[length:var(--text-small)] font-medium text-black">
+        <motion.div variants={ITEM} className="mt-3 w-full whitespace-nowrap rounded-lg btn-primary px-4 py-2.5 text-center text-[length:var(--text-small)] font-medium">
           <p>{panel.action}</p>
         </motion.div>
       )}

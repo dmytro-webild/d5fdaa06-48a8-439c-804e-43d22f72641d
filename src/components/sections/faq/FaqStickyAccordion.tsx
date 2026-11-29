@@ -85,7 +85,7 @@ const FaqStickyAccordion = ({
                     {contactCard.title && <h3 className="text-[length:var(--text-h3)] font-medium tracking-[-0.02em]">{contactCard.title}</h3>}
                     {contactCard.description && <p className="mt-2 text-balance text-[length:var(--text-small)] leading-[1.5] text-white/75">{contactCard.description}</p>}
                     {contactCard.button && (
-                      <a href={contactCard.button.href} className="mt-4 inline-flex min-h-10 w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-white px-4 text-[length:var(--text-small)] font-medium text-black transition-opacity duration-300 hover:opacity-90">
+                      <a href={contactCard.button.href} className="mt-4 inline-flex min-h-10 w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg btn-primary px-4 text-[length:var(--text-small)] font-medium transition-opacity duration-300 hover:opacity-90">
                         {contactCard.button.text}
                         <ArrowRight size={14} aria-hidden="true" />
                       </a>

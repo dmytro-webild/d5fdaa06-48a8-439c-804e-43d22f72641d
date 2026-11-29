@@ -772,7 +772,7 @@ const ApproveUi = ({ ui, play, loop, delay }: Motion & { ui: ApproveSpec }) => {
         transition={{ duration: 0.45, ease, delay: delay + 0.1 }}
         className="mt-[clamp(0.5rem,2.5cqw,1rem)] flex gap-2"
       >
-        <div className="flex h-[clamp(2rem,10cqw,2.25rem)] flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-white px-3 text-black">
+        <div className="flex h-[clamp(2rem,10cqw,2.25rem)] flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-primary text-primary-foreground px-3">
           <Check aria-hidden="true" size={14} strokeWidth={2} className="shrink-0" />
           <p className="whitespace-nowrap text-[length:var(--text-small)] font-medium">{ui.primary}</p>
         </div>
