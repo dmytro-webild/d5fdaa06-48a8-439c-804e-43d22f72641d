@@ -29,19 +29,13 @@ const defaultItems: FaqItem[] = [
   { question: "Can I cancel at any time?", answer: "Plans are monthly and you can cancel in one click. Your data stays available to export for 90 days." },
 ];
 
-const defaultContact: ContactCard = {
-  title: "Still have questions?",
-  description: "Our team answers within one working day.",
-  button: { text: "Talk to us", href: "#" },
-};
-
 const FaqStickyAccordion = ({
   label = "FAQ",
   title = "Questions, answered before you ask.",
   mutedTitle = "answered before you ask.",
   description = "Everything teams ask us before they switch their finance to Veyra.",
   items = defaultItems,
-  contactCard = defaultContact,
+  contactCard = null,
   ariaLabel,
   className = "",
 }: FaqStickyAccordionProps) => {

@@ -441,14 +441,7 @@ export default function HomePage() {
               answer: "Once onboarding is complete and target parameters are approved, custom Facebook and Instagram advertising campaigns typically launch within five business days."
             }
           ]}
-          contactCard={{
-            title: "Ready for more leads?",
-            description: "Schedule an initial intake call to review your target territory and growth goals.",
-            button: {
-              text: "Book intake call",
-              href: "#contact"
-            }
-          }}
+          contactCard={null}
         />
       </div>
 
