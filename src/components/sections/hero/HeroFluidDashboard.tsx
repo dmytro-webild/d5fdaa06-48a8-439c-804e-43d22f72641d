@@ -3,7 +3,6 @@ import {
   ArrowRight,
   CheckCircle2,
   Calendar,
-  Sparkle,
 } from "lucide-react";
 import MutedAccentTitle from "@/components/kit/MutedAccentTitle";
 import { useKitMotion } from "@/components/kit/kitMotion";
@@ -83,7 +82,13 @@ export default function HeroFluidDashboard({
               {...rise(0)}
               className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-medium text-foreground shadow-xs"
             >
-              <Sparkle aria-hidden="true" className="size-3.5 text-accent fill-accent" />
+              <div className="flex size-4 shrink-0 items-center justify-center rounded-xs bg-white p-0.5">
+                <img
+                  src="https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png"
+                  alt="Lumli Digital"
+                  className="h-full w-full object-contain"
+                />
+              </div>
               <span>{tag}</span>
             </motion.div>
           )}
@@ -154,9 +159,18 @@ export default function HeroFluidDashboard({
             {...rise(4)}
             className="mt-12 pt-8 border-t border-border/70 w-full max-w-3xl flex flex-col items-center"
           >
-            <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground/80 mb-4 text-center">
-              Built For US Roofing Contractors
-            </p>
+            <div className="flex items-center gap-2 mb-4">
+              <div className="flex size-5 shrink-0 items-center justify-center rounded-xs bg-white p-0.5 shadow-xs">
+                <img
+                  src="https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png"
+                  alt="Lumli Digital"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+              <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground/90 text-center">
+                Built For US Roofing Contractors
+              </p>
+            </div>
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs sm:text-sm text-foreground/80 font-medium">
               {trustPoints.map((point, i) => (
                 <div key={i} className="flex items-center gap-2">

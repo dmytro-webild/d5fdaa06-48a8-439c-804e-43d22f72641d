@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarLoginTab
           brand="Lumli Digital"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png"
           navItems={[
             {
               name: "Services",
@@ -46,6 +47,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterSubscribeWordmark
           brand="Lumli Digital"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png"
           description="Done-for-you roofing lead generation through targeted Facebook and Instagram advertising."
           subscribe={{
             placeholder: "Enter your work email",

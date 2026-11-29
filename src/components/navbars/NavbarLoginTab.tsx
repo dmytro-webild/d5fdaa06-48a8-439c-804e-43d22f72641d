@@ -10,6 +10,7 @@ type Button = { text: string; href: string };
 
 type NavbarLoginTabProps = {
   brand?: string;
+  logoSrc?: string;
   navItems?: NavItem[];
   primaryButton?: Button;
   secondaryButton?: Button;
@@ -27,6 +28,7 @@ const DEFAULT_ITEMS: NavItem[] = [
 
 export default function NavbarLoginTab({
   brand = "Veyra",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png",
   navItems = DEFAULT_ITEMS,
   primaryButton = { text: "Start for free", href: "#pricing" },
   secondaryButton = { text: "Log in", href: "#" },
@@ -74,8 +76,14 @@ export default function NavbarLoginTab({
             transition={{ duration: base, ease, delay: 0.15 }}
             className="mx-auto flex h-[4.5rem] w-[var(--container)] items-center gap-[clamp(1rem,2.4vw,2.25rem)]"
           >
-            <a href="#" aria-label={brand} className="flex shrink-0 items-center gap-2 text-foreground">
-              {mark}
+            <a href="#" aria-label={brand} className="flex shrink-0 items-center gap-2.5 text-foreground">
+              {logoSrc ? (
+                <div className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-white p-1 shadow-xs">
+                  <img src={logoSrc} alt={brand} className="h-full w-full object-contain" />
+                </div>
+              ) : (
+                mark
+              )}
               <p className="text-[length:var(--text-h3)] font-medium leading-none tracking-[-0.03em]">{brand}</p>
             </a>
             <div className="ml-auto flex shrink-0 items-center gap-2">
