@@ -379,7 +379,7 @@ export default function HomePage() {
             "Facebook & Instagram ad management",
             "Ad creative development and testing",
             "Lead generation and qualification",
-            "Leads delivered directly to clients",
+            "Leads delivered directly to you",
             "Ongoing campaign optimization",
             "Performance tracking and reporting"
           ]}
