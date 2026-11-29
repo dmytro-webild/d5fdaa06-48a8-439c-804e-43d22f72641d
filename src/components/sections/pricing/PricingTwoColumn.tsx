@@ -52,7 +52,7 @@ export default function PricingTwoColumn({
   monthlyNote = "Standard rate • Billed month-to-month",
   upfrontPrice = "$3,150",
   upfrontPeriod = "/ 6 months",
-  upfrontSavings = "Save 30% ($1,350 savings)",
+  upfrontSavings = "Save $1,350",
   upfrontNote = "$525/mo equivalent • Billed upfront",
   price,
   pricePeriod,
