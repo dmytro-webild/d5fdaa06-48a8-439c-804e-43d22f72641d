@@ -426,10 +426,10 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactFluidForm" data-webild-section-id="ContactFluidForm-1" data-section="contact">
         <ContactFluidForm
-          tag="Ready to Scale Your Roofing Business?"
-          title="Book your free strategy call and claim your territory."
+          tag="Get Started"
+          title="Ready to Scale Your Roofing Business?"
           mutedTitle="and claim your territory."
-          description="Speak directly with our roofing growth team to see how our done-for-you Meta ad system generates 15+ exclusive qualified leads every single month."
+          description="Book your free 15-min call and claim your territory."
           buttonText="Book Your Free Call"
           reassuranceText="Free 15-minute consultation · No obligation."
         />
