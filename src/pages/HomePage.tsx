@@ -11,7 +11,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroFluidDashboard" data-webild-section-id="HeroFluidDashboard-1" data-section="hero">
         <HeroFluidDashboard
-          tag="Done-For-You Meta Ads • Exclusively for US Roofing Businesses"
+          tag="Done-For-You Meta Ads"
           title="15+ Qualified Roofing Leads Every Month."
           mutedTitle="Performance Guaranteed."
           description="We build and manage targeted Facebook & Instagram ad campaigns that deliver exclusive homeowner enquiries straight to your sales team. No generalist marketing fluff — just predictable roofing jobs."
