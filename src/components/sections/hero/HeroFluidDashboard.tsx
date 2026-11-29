@@ -52,7 +52,6 @@ export default function HeroFluidDashboard({
     "Exclusively US Roofing Contractors",
     "15 Qualified Lead Minimum",
     "Meta Ad Specialists (FB & IG)",
-    "No Long-Term Contracts",
   ];
 
   return (
