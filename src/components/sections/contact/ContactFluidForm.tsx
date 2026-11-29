@@ -80,20 +80,9 @@ const ContactFluidForm = ({
           />
 
           <div className="relative z-10 max-w-3xl mx-auto flex flex-col items-center text-center">
-            <motion.div
-              {...rise(0)}
-              className="mb-4 flex size-12 shrink-0 items-center justify-center rounded-xl bg-white p-2 shadow-md"
-            >
-              <img
-                src="https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png"
-                alt="Lumli Digital"
-                className="h-full w-full object-contain"
-              />
-            </motion.div>
-
             {tag && (
               <motion.div
-                {...rise(0.05)}
+                {...rise(0)}
                 className="inline-flex items-center gap-2 rounded-lg border border-border bg-background/80 px-3.5 py-1.5 text-foreground/85 backdrop-blur-sm"
               >
                 <Sparkle aria-hidden="true" className="size-3.5 text-primary" fill="currentColor" />

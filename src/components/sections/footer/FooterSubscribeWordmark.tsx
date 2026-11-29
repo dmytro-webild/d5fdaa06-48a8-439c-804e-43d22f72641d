@@ -8,7 +8,6 @@ type Column = { title: string; links: Link[] };
 
 type FooterSubscribeWordmarkProps = {
   brand?: string;
-  logoSrc?: string;
   description?: string;
   subscribe?: { placeholder?: string; button?: string };
   successText?: string;
@@ -29,7 +28,6 @@ const DEFAULT_COLUMNS: Column[] = [
 
 export default function FooterSubscribeWordmark({
   brand = "Veyra",
-  logoSrc = "https://storage.googleapis.com/webild/users/user_3FlzQsxiYdrM4aXHZmSOeQNKP1F/uploaded-1795968650606-qis5gmql.png",
   description = "One calm view of your money, built for small teams.",
   subscribe = { placeholder: "you@company.com", button: "Subscribe" },
   successText = "Subscribed",
@@ -64,8 +62,14 @@ export default function FooterSubscribeWordmark({
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-16">
           <motion.div {...rise(0)} className="max-w-[26rem]">
             <a href="#" aria-label={brand} className="flex items-center gap-3 text-foreground">
-              <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-white p-1.5 shadow-sm">
-                <img src={logoSrc} alt={brand} className="h-full w-full object-contain" />
+              <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-white text-black">
+                <svg aria-hidden="true" viewBox="0 0 20 20" className="size-5 fill-current">
+                  <circle cx="10" cy="4.5" r="2" />
+                  <circle cx="10" cy="15.5" r="2" />
+                  <circle cx="4.5" cy="10" r="2" />
+                  <circle cx="15.5" cy="10" r="2" />
+                  <circle cx="10" cy="10" r="1.6" />
+                </svg>
               </div>
               <p className="text-[length:var(--text-h3)] font-medium leading-none tracking-[-0.03em]">{brand}</p>
             </a>
