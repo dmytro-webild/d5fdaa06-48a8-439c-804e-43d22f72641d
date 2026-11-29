@@ -297,7 +297,7 @@ export default function HomePage() {
             },
             {
               title: "Deliver leads instantly",
-              description: "Every qualified prospect is routed directly to your team via phone and email so you can schedule estimates right away.",
+              description: "Every qualified prospect is routed directly to you or your team via phone call connect so you can schedule estimates right away.",
               ui: {
                 kind: "connect",
                 variant: "flow",
