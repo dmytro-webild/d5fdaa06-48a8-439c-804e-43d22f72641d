@@ -22,10 +22,6 @@ export default function Layout() {
               href: "#integrations"
             },
             {
-              name: "Reviews",
-              href: "#testimonial"
-            },
-            {
               name: "FAQ",
               href: "#faq"
             }
@@ -83,10 +79,6 @@ export default function Layout() {
                 {
                   text: "Our Process",
                   href: "#process"
-                },
-                {
-                  text: "Client Results",
-                  href: "#testimonial"
                 },
                 {
                   text: "Schedule Call",
