@@ -32,7 +32,7 @@ export default function Layout() {
           ]}
           primaryButton={{
             text: "Book Call",
-            href: "#contact"
+            href: "https://calendly.com/lumlidigital-info/15"
           }}
         />
       </header>
@@ -83,7 +83,7 @@ export default function Layout() {
                 },
                 {
                   text: "Schedule Call",
-                  href: "#contact"
+                  href: "https://calendly.com/lumlidigital-info/15"
                 }
               ]
             },

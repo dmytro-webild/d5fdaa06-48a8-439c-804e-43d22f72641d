@@ -38,7 +38,7 @@ const ContactFluidForm = ({
   mutedTitle = "and claim your territory.",
   description = "Speak directly with our roofing growth team to see how our done-for-you Meta ad system generates 15+ exclusive qualified leads every single month.",
   buttonText = "Book Your Free Call",
-  buttonHref = "mailto:lumlidigital.info@gmail.com?subject=Book%20Roofing%20Strategy%20Call",
+  buttonHref = "https://calendly.com/lumlidigital-info/15",
   reassuranceText = "Free 15-minute consultation · No obligation.",
   ariaLabel = "Book your free call",
   className = "",
