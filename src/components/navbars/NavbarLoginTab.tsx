@@ -52,14 +52,6 @@ export default function NavbarLoginTab({
     animate(y, hide ? "-100%" : "0%", { duration: base * 0.7, ease });
   });
 
-  const mark = (
-    <svg aria-hidden="true" viewBox="0 0 20 20" className="size-[1.125rem] shrink-0 fill-current">
-      <rect x="1" y="1" width="7.5" height="7.5" rx="1.5" />
-      <rect x="1" y="11.5" width="7.5" height="7.5" rx="1.5" />
-      <rect x="11.5" y="11.5" width="7.5" height="7.5" rx="1.5" />
-    </svg>
-  );
-
   return (
     <>
       <motion.nav aria-label="Main" style={{ y }} className="fixed inset-x-0 top-0 z-50">
@@ -75,7 +67,6 @@ export default function NavbarLoginTab({
             className="mx-auto flex h-[4.5rem] w-[var(--container)] items-center gap-[clamp(1rem,2.4vw,2.25rem)]"
           >
             <a href="#" aria-label={brand} className="flex shrink-0 items-center gap-2 text-foreground">
-              {mark}
               <p className="text-[length:var(--text-h3)] font-medium leading-none tracking-[-0.03em]">{brand}</p>
             </a>
             <div className="ml-auto flex shrink-0 items-center gap-2">
