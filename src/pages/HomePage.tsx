@@ -2,7 +2,6 @@ import HeroFluidDashboard from "@/components/sections/hero/HeroFluidDashboard";
 import FeaturesFluidUseCases from "@/components/sections/features/FeaturesFluidUseCases";
 import IntegrationsTileGrid from "@/components/sections/features/IntegrationsTileGrid";
 import ProcessFluidSteps from "@/components/sections/features/ProcessFluidSteps";
-import TestimonialGlassSlider from "@/components/sections/testimonial/TestimonialGlassSlider";
 import FaqStickyAccordion from "@/components/sections/faq/FaqStickyAccordion";
 import ContactFluidForm from "@/components/sections/contact/ContactFluidForm";
 
@@ -355,57 +354,6 @@ export default function HomePage() {
                 primary: "Deliver 15+",
                 secondary: "Active"
               }
-            }
-          ]}
-        />
-      </div>
-
-      <div id="testimonial" data-webild-section="TestimonialGlassSlider" data-webild-section-id="TestimonialGlassSlider-1" data-section="testimonial">
-        <TestimonialGlassSlider
-          label="Contractor Results"
-          title="What roofing owners say about our campaigns"
-          mutedTitle="about our campaigns"
-          description="US contractors use our paid ad systems to keep their sales calendars filled with qualified roof replacement estimates."
-          items={[
-            {
-              quote: "Lumli Digital replaced our unpredictable word-of-mouth leads with a steady stream of qualified homeowner calls every single week.",
-              name: "Kevin Walsh",
-              role: "Owner, Walsh Roofing",
-              metric: "15+ leads / mo",
-              imageSrc: "https://img.b2bpic.net/free-photo/bearded-builder-man-construction-uniform-safety-helmet-looking-camera-happy-excited-clenching-fist-smiling-cheerfully-standing-orange-background_141793-110671.jpg",
-              imageAlt: "Bearded builder man in construction uniform and safety helmet looking at camera happy and excited clenching fist smiling cheerfully standing over orange background"
-            },
-            {
-              quote: "We do not touch the ad accounts. They bring in qualified homeowners and we just send estimators out to win jobs.",
-              name: "Molly Foster",
-              role: "MD, Foster Roof Contracting",
-              metric: "0 ad workload",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-builder-woman-construction-uniform-safety-helmet-happy-excited-standing-white-wall_141793-129213.jpg",
-              imageAlt: "Young builder woman in construction uniform and safety helmet  happy and excited standing over white wall"
-            },
-            {
-              quote: "Filtering by service area beforehand means our estimators stop wasting time driving out for invalid roofing leads.",
-              name: "Jacob Patel",
-              role: "Founder, Apex Roofing",
-              metric: "100% targeted",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-entrepreneur-working-night_23-2148499679.jpg",
-              imageAlt: "Young entrepreneur working at night"
-            },
-            {
-              quote: "Their exclusive focus on roofing shows in the lead quality. The return on our ad spend has been consistent from month one.",
-              name: "Rachel Reid",
-              role: "Owner, Reid Roofing",
-              metric: "High ad ROI",
-              imageSrc: "https://img.b2bpic.net/free-photo/expressive-young-lady-posing-studio_176474-73545.jpg",
-              imageAlt: "Expressive young lady posing in the studio"
-            },
-            {
-              quote: "The performance guarantee made taking on paid advertising completely risk-free for our roofing business.",
-              name: "Liam Okafor",
-              role: "Ops Manager, Shield Roof",
-              metric: "Guaranteed",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-man-wearing-waistcoat-with-laptop_1368-3229.jpg",
-              imageAlt: "Happy man wearing waistcoat with laptop"
             }
           ]}
         />
