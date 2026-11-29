@@ -18,6 +18,10 @@ export default function Layout() {
               href: "#process"
             },
             {
+              name: "Pricing",
+              href: "#pricing"
+            },
+            {
               name: "Integrations",
               href: "#integrations"
             },
