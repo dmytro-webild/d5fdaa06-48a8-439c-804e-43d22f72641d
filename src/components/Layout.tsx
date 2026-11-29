@@ -31,7 +31,7 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Book Intake Call",
+            text: "Book Call",
             href: "#contact"
           }}
           secondaryButton={{
