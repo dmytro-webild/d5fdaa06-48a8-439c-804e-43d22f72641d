@@ -74,7 +74,7 @@ export default function HomePage() {
               heading: "Filter out unqualified inquiries automatically.",
               description: "Our screening forms ensure every lead is a property owner within your service territory with a real project scope.",
               points: [
-                "Address and zip verification",
+                "Service area matching",
                 "Property owner confirmation",
                 "Project scope details"
               ],
@@ -90,12 +90,12 @@ export default function HomePage() {
                     done: true
                   },
                   {
-                    name: "Zip code verified",
+                    name: "Service area matching",
                     time: "Just now",
                     done: true
                   },
                   {
-                    name: "Roof condition checked",
+                    name: "Roofing project requirements",
                     time: "Just now",
                     done: true
                   },
