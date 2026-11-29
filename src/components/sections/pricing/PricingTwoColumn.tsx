@@ -68,7 +68,7 @@ export default function PricingTwoColumn({
 }: PricingTwoColumnProps) {
   const reduce = useReducedMotion();
   const { ease, base } = useKitMotion();
-  const [selectedPlan, setSelectedPlan] = useState<"upfront" | "monthly">("upfront");
+  const [selectedPlan, setSelectedPlan] = useState<"monthly" | "upfront">("monthly");
 
   const activeMonthlyPrice = price || monthlyPrice;
   const activeMonthlyPeriod = pricePeriod || monthlyPeriod;
@@ -153,7 +153,34 @@ export default function PricingTwoColumn({
 
               {/* Plan Choice Selector Cards */}
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {/* 6-Month Upfront Card */}
+                {/* Monthly Card (First) */}
+                <button
+                  type="button"
+                  onClick={() => setSelectedPlan("monthly")}
+                  className={cn(
+                    "text-left p-3.5 rounded-xl border transition-all cursor-pointer relative flex flex-col justify-between",
+                    !isUpfront
+                      ? "border-primary bg-primary/10 ring-1 ring-primary/30 shadow-xs"
+                      : "border-border bg-card/60 hover:border-border/80 hover:bg-white/5 opacity-80"
+                  )}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-1.5">
+                      <span className="text-[length:var(--text-small)] font-semibold text-foreground">
+                        Monthly Billing
+                      </span>
+                    </div>
+                    <div className="mt-2 flex items-baseline gap-1">
+                      <span className="text-[length:var(--text-h3)] font-semibold text-foreground">{activeMonthlyPrice}</span>
+                      <span className="text-[11px] text-muted-foreground">{activeMonthlyPeriod}</span>
+                    </div>
+                  </div>
+                  <p className="mt-2 text-[11px] text-muted-foreground leading-tight">
+                    Flexible month-to-month
+                  </p>
+                </button>
+
+                {/* 6-Month Upfront Card (Second) */}
                 <button
                   type="button"
                   onClick={() => setSelectedPlan("upfront")}
@@ -180,33 +207,6 @@ export default function PricingTwoColumn({
                   </div>
                   <p className="mt-2 text-[11px] text-muted-foreground leading-tight">
                     $525/mo • Save $1,350
-                  </p>
-                </button>
-
-                {/* Monthly Card */}
-                <button
-                  type="button"
-                  onClick={() => setSelectedPlan("monthly")}
-                  className={cn(
-                    "text-left p-3.5 rounded-xl border transition-all cursor-pointer relative flex flex-col justify-between",
-                    !isUpfront
-                      ? "border-primary bg-primary/10 ring-1 ring-primary/30 shadow-xs"
-                      : "border-border bg-card/60 hover:border-border/80 hover:bg-white/5 opacity-80"
-                  )}
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-1.5">
-                      <span className="text-[length:var(--text-small)] font-semibold text-foreground">
-                        Monthly Billing
-                      </span>
-                    </div>
-                    <div className="mt-2 flex items-baseline gap-1">
-                      <span className="text-[length:var(--text-h3)] font-semibold text-foreground">{activeMonthlyPrice}</span>
-                      <span className="text-[11px] text-muted-foreground">{activeMonthlyPeriod}</span>
-                    </div>
-                  </div>
-                  <p className="mt-2 text-[11px] text-muted-foreground leading-tight">
-                    Flexible month-to-month
                   </p>
                 </button>
               </div>
