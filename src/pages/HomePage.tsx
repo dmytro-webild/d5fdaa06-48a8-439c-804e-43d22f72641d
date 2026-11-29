@@ -363,16 +363,18 @@ export default function HomePage() {
       <div id="pricing" data-webild-section="PricingTwoColumn" data-webild-section-id="PricingTwoColumn-1" data-section="pricing">
         <PricingTwoColumn
           tag="Transparent Pricing"
-          title="Fixed $750/month package with guaranteed performance."
+          title="Flexible management plans with guaranteed performance."
           mutedTitle="with guaranteed performance."
-          description="No hidden fees, setup costs, or long-term contracts. We manage your entire Meta advertising system for one predictable monthly rate."
-          price="$750"
-          pricePeriod="/ month"
-          managementFeeLabel="Monthly Management Fee"
+          description="Choose our standard $750 monthly rate or save 30% with a six-month upfront plan ($3,150). No hidden fees, setup costs, or long-term commitments."
+          monthlyPrice="$750"
+          monthlyPeriod="/ month"
+          upfrontPrice="$3,150"
+          upfrontPeriod="/ 6 months"
+          managementFeeLabel="Management Fee Options"
           ctaText="Book a Free Strategy Call"
           ctaHref="#contact"
-          adSpendNotice="Advertising spend is separate from the $750 monthly management fee."
-          inclusionsTitle="Everything included in your monthly package:"
+          adSpendNotice="Advertising spend is separate from the management fee."
+          inclusionsTitle="Everything included in your package:"
           inclusions={[
             "Facebook & Instagram ad management",
             "Ad creative development and testing",

@@ -1,5 +1,6 @@
+import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { Sparkle, Check, ArrowRight, ShieldCheck, Info } from "lucide-react";
+import { Sparkle, Check, ArrowRight, ShieldCheck, Info, Percent } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import MutedAccentTitle from "@/components/kit/MutedAccentTitle";
@@ -12,6 +13,13 @@ export type PricingTwoColumnProps = {
   title?: string;
   mutedTitle?: string;
   description?: string;
+  monthlyPrice?: string;
+  monthlyPeriod?: string;
+  monthlyNote?: string;
+  upfrontPrice?: string;
+  upfrontPeriod?: string;
+  upfrontSavings?: string;
+  upfrontNote?: string;
   price?: string;
   pricePeriod?: string;
   managementFeeLabel?: string;
@@ -36,16 +44,23 @@ const DEFAULT_INCLUSIONS = [
 
 export default function PricingTwoColumn({
   tag = "Transparent Pricing",
-  title = "Fixed $750/month package with guaranteed performance.",
+  title = "Flexible management pricing with guaranteed performance.",
   mutedTitle = "with guaranteed performance.",
-  description = "No hidden fees, setup costs, or long-term contracts. We manage your entire Meta advertising system for one predictable monthly rate.",
-  price = "$750",
-  pricePeriod = "/ month",
-  managementFeeLabel = "Monthly Management Fee",
+  description = "Choose our standard $750 monthly rate or save 30% with our six-month upfront plan ($3,150). No hidden fees, setup costs, or long-term commitments.",
+  monthlyPrice = "$750",
+  monthlyPeriod = "/ month",
+  monthlyNote = "Standard rate • Billed month-to-month",
+  upfrontPrice = "$3,150",
+  upfrontPeriod = "/ 6 months",
+  upfrontSavings = "Save 30% ($1,350 savings)",
+  upfrontNote = "$525/mo equivalent • Billed upfront",
+  price,
+  pricePeriod,
+  managementFeeLabel = "Management Fee Options",
   ctaText = "Book a Free Strategy Call",
   ctaHref = "#contact",
-  adSpendNotice = "Advertising spend is separate from the $750 monthly management fee.",
-  inclusionsTitle = "Everything included in your monthly package",
+  adSpendNotice = "Advertising spend is separate from the management fee.",
+  inclusionsTitle = "Everything included in your package",
   inclusions = DEFAULT_INCLUSIONS,
   guaranteeTitle = "Our Lead Guarantee",
   guaranteeText = "15 Qualified Roofing Leads Per Month, or We Work for Free Until We Deliver.",
@@ -53,6 +68,10 @@ export default function PricingTwoColumn({
 }: PricingTwoColumnProps) {
   const reduce = useReducedMotion();
   const { ease, base } = useKitMotion();
+  const [selectedPlan, setSelectedPlan] = useState<"upfront" | "monthly">("upfront");
+
+  const activeMonthlyPrice = price || monthlyPrice;
+  const activeMonthlyPeriod = pricePeriod || monthlyPeriod;
 
   const follow = (delay: number) => ({
     initial: reduce ? false : { opacity: 0, y: 16 },
@@ -60,6 +79,8 @@ export default function PricingTwoColumn({
     viewport: { once: true, margin: "0px 0px -8% 0px" },
     transition: { duration: base, ease, delay }
   });
+
+  const isUpfront = selectedPlan === "upfront";
 
   return (
     <section aria-label={title} id="pricing" className={cn("py-[var(--section-space)] text-foreground relative overflow-hidden", className)}>
@@ -87,36 +108,111 @@ export default function PricingTwoColumn({
 
         {/* Two Column Layout Grid */}
         <div className="mt-[clamp(2rem,4vw,3.5rem)] grid gap-8 lg:grid-cols-12 lg:items-stretch">
-          {/* Left Column: Management Fee & CTA */}
+          {/* Left Column: Management Fee & Payment Choices */}
           <motion.div
             {...follow(0.18)}
             className="lg:col-span-5 flex flex-col justify-between kit-card p-6 md:p-8 rounded-[var(--radius-card)] border border-border bg-card relative overflow-hidden"
           >
             <div>
-              <div className="flex items-center justify-between gap-3 pb-4">
+              <div className="flex items-center justify-between gap-3 pb-4 border-b border-border/60">
                 <span className="text-[length:var(--text-label)] uppercase tracking-wider font-semibold text-primary">
                   {managementFeeLabel}
                 </span>
-                <span className="inline-flex items-center rounded-full bg-primary/10 border border-primary/20 px-3 py-0.5 text-[length:var(--text-label)] font-medium text-primary">
-                  Fixed Rate
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 border border-primary/20 px-3 py-0.5 text-[length:var(--text-label)] font-medium text-primary">
+                  <Percent size={12} />
+                  Save 30% Upfront
                 </span>
               </div>
 
-              <div className="mt-4 flex items-baseline gap-2">
-                <span className="text-[clamp(2.75rem,5vw,4.25rem)] font-semibold tracking-tight text-foreground leading-none">
-                  {price}
-                </span>
-                <span className="text-[length:var(--text-body-lg)] font-medium text-muted-foreground">
-                  {pricePeriod}
-                </span>
+              {/* Main Displayed Price */}
+              <div className="mt-6">
+                <div className="flex items-baseline gap-2">
+                  <span className="text-[clamp(2.75rem,5vw,4.25rem)] font-semibold tracking-tight text-foreground leading-none">
+                    {isUpfront ? upfrontPrice : activeMonthlyPrice}
+                  </span>
+                  <span className="text-[length:var(--text-body-lg)] font-medium text-muted-foreground">
+                    {isUpfront ? upfrontPeriod : activeMonthlyPeriod}
+                  </span>
+                </div>
+
+                <div className="mt-2.5 flex items-center gap-2">
+                  {isUpfront ? (
+                    <span className="inline-flex items-center gap-1 rounded-md bg-primary/20 text-primary px-2.5 py-1 text-xs font-semibold">
+                      {upfrontSavings}
+                    </span>
+                  ) : (
+                    <span className="inline-flex items-center gap-1 rounded-md bg-white/5 text-muted-foreground px-2.5 py-1 text-xs font-medium">
+                      Standard Monthly Rate
+                    </span>
+                  )}
+                  <span className="text-[length:var(--text-small)] text-muted-foreground">
+                    {isUpfront ? upfrontNote : monthlyNote}
+                  </span>
+                </div>
               </div>
 
-              <p className="mt-3 text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
-                Full-service Meta ad creation, campaign optimization, screening, and direct lead delivery for roofing contractors.
-              </p>
+              {/* Plan Choice Selector Cards */}
+              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {/* 6-Month Upfront Card */}
+                <button
+                  type="button"
+                  onClick={() => setSelectedPlan("upfront")}
+                  className={cn(
+                    "text-left p-3.5 rounded-xl border transition-all cursor-pointer relative flex flex-col justify-between",
+                    isUpfront
+                      ? "border-primary bg-primary/10 ring-1 ring-primary/30 shadow-xs"
+                      : "border-border bg-card/60 hover:border-border/80 hover:bg-white/5 opacity-80"
+                  )}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-1.5">
+                      <span className="text-[length:var(--text-small)] font-semibold text-foreground">
+                        6 Months Upfront
+                      </span>
+                      <span className="shrink-0 rounded-full bg-primary text-primary-foreground text-[10px] font-bold px-1.5 py-0.5">
+                        -30%
+                      </span>
+                    </div>
+                    <div className="mt-2 flex items-baseline gap-1">
+                      <span className="text-[length:var(--text-h3)] font-semibold text-foreground">{upfrontPrice}</span>
+                      <span className="text-[11px] text-muted-foreground">/ 6 mo</span>
+                    </div>
+                  </div>
+                  <p className="mt-2 text-[11px] text-muted-foreground leading-tight">
+                    $525/mo • Save $1,350
+                  </p>
+                </button>
+
+                {/* Monthly Card */}
+                <button
+                  type="button"
+                  onClick={() => setSelectedPlan("monthly")}
+                  className={cn(
+                    "text-left p-3.5 rounded-xl border transition-all cursor-pointer relative flex flex-col justify-between",
+                    !isUpfront
+                      ? "border-primary bg-primary/10 ring-1 ring-primary/30 shadow-xs"
+                      : "border-border bg-card/60 hover:border-border/80 hover:bg-white/5 opacity-80"
+                  )}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-1.5">
+                      <span className="text-[length:var(--text-small)] font-semibold text-foreground">
+                        Monthly Billing
+                      </span>
+                    </div>
+                    <div className="mt-2 flex items-baseline gap-1">
+                      <span className="text-[length:var(--text-h3)] font-semibold text-foreground">{activeMonthlyPrice}</span>
+                      <span className="text-[11px] text-muted-foreground">{activeMonthlyPeriod}</span>
+                    </div>
+                  </div>
+                  <p className="mt-2 text-[11px] text-muted-foreground leading-tight">
+                    Flexible month-to-month
+                  </p>
+                </button>
+              </div>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-border flex flex-col gap-6">
+            <div className="mt-8 pt-6 border-t border-border flex flex-col gap-5">
               <div>
                 <a
                   href={ctaHref}
