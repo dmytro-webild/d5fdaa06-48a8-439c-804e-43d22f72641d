@@ -147,7 +147,7 @@ export default function Layout() {
               href: "#"
             }
           ]}
-          copyright="© 2026 Lumli Digital. All rights reserved."
+          copyright="© 2026 Lumli Digital."
           successText="Thank you for subscribing!"
           sendingText="Sending request..."
           errorText="Unable to subscribe, please try again."
