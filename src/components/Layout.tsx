@@ -95,7 +95,7 @@ export default function Layout() {
                   href: "#faq"
                 },
                 {
-                  text: "Contact Support",
+                  text: "",
                   href: "#contact"
                 },
                 {
