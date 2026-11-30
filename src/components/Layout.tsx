@@ -126,20 +126,7 @@ export default function Layout() {
               ]
             }
           ]}
-          socials={[
-            {
-              text: "Facebook",
-              href: "#"
-            },
-            {
-              text: "Instagram",
-              href: "#"
-            },
-            {
-              text: "LinkedIn",
-              href: "#"
-            }
-          ]}
+          socials={[]}
           copyright="© 2026 Lumli Digital."
           successText="Thank you for subscribing!"
           sendingText="Sending request..."

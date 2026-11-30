@@ -36,11 +36,7 @@ export default function FooterSubscribeWordmark({
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
   columns = DEFAULT_COLUMNS,
-  socials = [
-    { text: "X / Twitter", href: "#" },
-    { text: "LinkedIn", href: "#" },
-    { text: "Dribbble", href: "#" },
-  ],
+  socials = [],
   copyright = "© 2026 Veyra. All rights reserved.",
   className = "",
 }: FooterSubscribeWordmarkProps) {
