@@ -159,7 +159,7 @@ export default function HomePage() {
           mutedTitle="roofing workflow seamlessly."
           description="We handle ad creation, lead qualification, and instant notifications so your sales team gets roofing enquiries without manual hassle."
           button={{
-            text: "Start Lead Flow",
+            text: "Book Call",
             href: "https://calendly.com/lumlidigital-info/15"
           }}
           items={[
